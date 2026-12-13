@@ -2,6 +2,8 @@
 
 A community-maintained fork of **[Caves of Qud Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1134036260)** by **Mura**.
 
+## Development of new features or reworks on pause while we see how the Diaspora DLC expands and what it adds. Bugs will still be addressed so please feel free to submit Issues!
+
 **On the Steam Workshop:** [Qud Expanded Community Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=3785441196) ·
 **Not on Steam?** [Download the latest release](https://github.com/vixygrey/qud-expanded-community-edition/releases/latest)
 
