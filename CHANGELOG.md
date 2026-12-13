@@ -16,6 +16,11 @@ recorded because contributors need them, not because subscribers do.
 
 ## [Unreleased]
 
+### Changed
+
+- **(internal) The README now notes the pause on new features and reworks** while the Diaspora DLC
+  develops; bug fixes remain welcome.
+
 ## [2.23.0] - 2026-10-16
 
 ### Added
